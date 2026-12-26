@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+*.csv
+!examples/baseline.csv
+!examples/candidate.csv
+*.mp4
+*.npy
+*.npz
+*.html
+.env
+data/
+runs/
